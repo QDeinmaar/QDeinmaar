@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="192" viewBox="0 0 880 192" role="img" aria-label="now">
+<style>
+  text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; fill: #c4c4c4; }
+  .m { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; font-size: 12px; fill: #7a7a7a; }
+  .w { fill: #f5f5f5; }
+  .h { fill: #f5f5f5; font-size: 12px; letter-spacing: 5px; }
+</style>
+<rect x="0.5" y="0.5" width="879" height="191" fill="#000000" stroke="#262626"/>
+<path d="M1 13V1h12M867 191h12v-12" fill="none" stroke="#f5f5f5"/>
+<path d="M24 31l6-11 6 11z" fill="none" stroke="#f5f5f5"/><text x="48" y="30" class="h">NOW</text><path d="M30 61l4 4-4 4-4-4z" fill="#f5f5f5"/><text x="48" y="70" class="m">learning</text><text x="148" y="70">reverse engineering, applied cryptography</text><path d="M30 91l4 4-4 4-4-4z" fill="#f5f5f5"/><text x="48" y="100" class="m">building</text><text x="148" y="100">AI_Rev_agent, EDR</text><path d="M30 121l4 4-4 4-4-4z" fill="#f5f5f5"/><text x="48" y="130" class="m">playing</text><text x="148" y="130">CTFs, then writing up every one of them</text><path d="M30 151l4 4-4 4-4-4z" fill="#f5f5f5"/><text x="48" y="160" class="m">hunting</text><text x="148" y="160">hard problems</text>
+</svg>

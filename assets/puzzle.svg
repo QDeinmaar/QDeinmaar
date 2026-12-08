@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="164" viewBox="0 0 880 164" role="img" aria-label="open problem">
+<style>
+  text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; fill: #c4c4c4; }
+  .m { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; font-size: 12px; fill: #7a7a7a; }
+  .w { fill: #f5f5f5; }
+  .h { fill: #f5f5f5; font-size: 12px; letter-spacing: 5px; }
+</style>
+<rect x="0.5" y="0.5" width="879" height="163" fill="#000000" stroke="#262626"/>
+<path d="M1 13V1h12M867 163h12v-12" fill="none" stroke="#f5f5f5"/>
+<path d="M24 31l6-11 6 11z" fill="none" stroke="#f5f5f5"/><text x="48" y="30" class="h">OPEN PROBLEM</text><text x="440.0" y="82" text-anchor="middle" class="m" style="font-size:16px;fill:#f5f5f5">KPKXW DJSOY RQJK CI NEIT S BXQDJKU FQDQZW RSI IQJPKZ WKT</text><path d="M24 108h832" stroke="#262626"/><text x="24" y="138">An old cipher, two small keys, 26 letters. Can you pull the message back out of the black hole?</text>
+</svg>
